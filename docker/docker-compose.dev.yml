@@ -157,13 +157,13 @@ services:
 
   redis:
     container_name: immich_redis
-    image: docker.io/valkey/valkey:9@sha256:3add1a336a920ea54770a001ab6feb3da5fceea96a40373a3a2cd469b815f0b7
+    image: ghcr.io/loong64/valkey:9
     healthcheck:
       test: redis-cli ping | grep -q PONG || exit 1
 
   database:
     container_name: immich_postgres
-    image: ghcr.io/immich-app/postgres:19-vectorchord1.5.0-upgrade
+    image: ghcr.io/loong64/immich-app/postgres:19-vectorchord1.5.0-upgrade
     env_file:
       - .env
     environment:

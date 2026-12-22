@@ -187,14 +187,20 @@ overrides:
   sharp: ^0.35.3
   tsc-alias: 1.9.12
 
-packageExtensionsChecksum: sha256-W6pFzyf+6QXnV91iA6oob0OGVkergPXDN1afLgoF53k=
+packageExtensionsChecksum: sha256-1/1guvt/DSoLMxxgRtg4pOpocU9fwy5yltdIQLG1eOs=
 
 pnpmfileChecksum: sha256-un98do36L0wZyqsjcLozQ3YUadCAn2yz5bXcBbOuyDA=
+
+patchedDependencies:
+  sharp@0.35.5: 28a268231fac0582154fa0d212337a3af49d61aa3bb1d28ee6d774371522c9f3
 
 importers:
 
   .:
     devDependencies:
+      lightningcss-linux-loong64-gnu:
+        specifier: https://registry.loong64.com/lightningcss-linux-loong64-gnu/-/lightningcss-linux-loong64-gnu-1.33.0.tgz
+        version: https://registry.loong64.com/lightningcss-linux-loong64-gnu/-/lightningcss-linux-loong64-gnu-1.33.0.tgz
       prettier:
         specifier: ^3.8.3
         version: 3.10.2
@@ -3068,59 +3074,65 @@ packages:
     os: [freebsd]
 
   '@img/sharp-libvips-darwin-arm64@1.3.4':
-    resolution: {integrity: sha512-5R89nBYiRdUlSWJxPhO+GVtaXzXSxKnRu/xqMn3KTA3L9EB9Oy/P+Nn2f2vlhPuUdy/Zusb2DarbyTpGCfEDuw==}
+    resolution: {integrity: sha512-cjWX99lVvkLxP0N0wOKbBRBUhNyR7AtlTmhGy0b9f5GmXobUIuuDUhOT9gosPA/2JkMbEwJVeAPyH4UVm/a9aQ==}
     cpu: [arm64]
     os: [darwin]
 
   '@img/sharp-libvips-darwin-x64@1.3.4':
-    resolution: {integrity: sha512-iR2OKH80yi0U+dUplyh3/xdpFvps6YkCwsXenIJxqxR1v9o+xtKTGbS9H7cps+2Vxjc8B1j96p75NmTGjIhtpQ==}
+    resolution: {integrity: sha512-Z/4V3+EZV0sluSihx1LD9IkfR56XaALsggyt7/1kLRfkpfBapHmquaj5pztLmhE//ijdEY+/PSMHSb4TgK+Rag==}
     cpu: [x64]
     os: [darwin]
 
   '@img/sharp-libvips-linux-arm64@1.3.4':
-    resolution: {integrity: sha512-Y3dgX/6lE2QhQb+Gxy0WZxfg9MEm/JBjamZpS2IklP7xIQoKN4hzAm7KcMVGtaVDt3neE9OKBC7vAfonA/Lr1A==}
+    resolution: {integrity: sha512-ETOxZSmSwu/CCCMvwv8DEr4ziq9PfmwORhDhzbN14E/03fn4vaebXaYisuhoCdud+Ozlv2xll8L88M+GKgiU+g==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
   '@img/sharp-libvips-linux-arm@1.3.4':
-    resolution: {integrity: sha512-LmRtTsOHuvM2+wlO2Db37dx5MiZhB0FvSunciw48YjdOkZz9KAiRbm8ujeMOA1INqmei5NapFxYEK1D1ZSidmw==}
+    resolution: {integrity: sha512-Of/9eb5HKOcfESn0TMZ5HgS8cpDWwO09YxrmG7qexTjhPhw/gWOTJL+5cYelgtyRXXzgVpHpsUWyTnpa5rpcAA==}
     cpu: [arm]
     os: [linux]
     libc: [glibc]
 
+  '@img/sharp-libvips-linux-loong64@1.3.4':
+    resolution: {integrity: sha512-5ikPq7B9FlpELSKCAQeHHBpOcAxd41QU1XjHsaBltMRd76NiIe/ZOu8JCqxlYfRah35kNLH6BoFWrcwQw13w/Q==}
+    cpu: [loong64]
+    os: [linux]
+    libc: [glibc]
+
   '@img/sharp-libvips-linux-ppc64@1.3.4':
-    resolution: {integrity: sha512-Le6boB8Tai0Nis+gIxIpKx68UDVVIqdR8Tin5Yf1z2LJJQLDJvCDRqRu+jC2qCoD+eIomonmOwB4smBRxfVpYQ==}
+    resolution: {integrity: sha512-sD7JVZF5VqfJ/5sfjoQg4bcuKTDsqZOej/9b1ef5P7BMAHTqXm+uHLNlAr2CkfcX4PZbhyj1Cl2iGkqPNFSRzw==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
   '@img/sharp-libvips-linux-riscv64@1.3.4':
-    resolution: {integrity: sha512-aHkkIEHPRdQEegJN20MLmGtxYD9R2wQr3Cwpddnu5+YKMt6Uzax7S9h5gpZTo8wyrGuZSlfQ63OevL5mTyOC7Q==}
+    resolution: {integrity: sha512-TYKh4nGto1bvoc1j+8PexvB4anLP05vrMeVgtHwjw9zKD1RnE3JkqIedD6X2s6oXTAK/zJoD6Ei4XS468Sm0zg==}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
   '@img/sharp-libvips-linux-s390x@1.3.4':
-    resolution: {integrity: sha512-ra/mB6MikESDUO7Yg+Mi95bFBb9GsObURuhnOv3OqknjGe9sZrG8tCe9q0xSIGrtLgvgw0gKnFWcK4blSgQOuQ==}
+    resolution: {integrity: sha512-SsXdHssTHf10iyPA6tXzqM3bIct6s0ZH2VABGou/EbTgztwJaep+jmjkeDvy4dvtXvhDLqFn4bpc0kqgG6Th0A==}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
   '@img/sharp-libvips-linux-x64@1.3.4':
-    resolution: {integrity: sha512-GJ//SSXbnwSDes02umB3nDJLFcQzw8a18V8fyhqr6tV515tOEMdImjjxj1AoafMRz56F3PHgftnj1QEKSU1zkw==}
+    resolution: {integrity: sha512-D5TEHiPAVIT4/GfvXklh+kSh4+Wuar5ux1J0UNuK5S0Wgbr2uznUemN9ul6Lnie+nxitC5dV/4pCzxpFiCgIpw==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
   '@img/sharp-libvips-linuxmusl-arm64@1.3.4':
-    resolution: {integrity: sha512-hvulFwtjUcagsis6BBxHwGFwWoNZjgYmULGVrZcyfNbjA8hKILbRxGg15/7w5HDyXHXUos/j6baAWqnCyQ2DWA==}
+    resolution: {integrity: sha512-XgovJOAZqfFNKK3X7+DqORBlQM54OkF4n6piUF7FTol0ZvMMA31/AFgMfyrKEq++1mwjQOCpD/33wO7Pwv+LPg==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
   '@img/sharp-libvips-linuxmusl-x64@1.3.4':
-    resolution: {integrity: sha512-6zXKeE/p39I1AmA3cJG35eyBGNqNddLnUXjhwBnsGjFPWqf5VKkDBEqaEkPDoTEtkxwi2vv8Tcr2mDyP4So7Fg==}
+    resolution: {integrity: sha512-tpM7JNkMRMUmNx68mYAX0MkZTqiV8lnUR5JsKPwP4GL57rF5L/wzQiLdRDIQLz2PzsZV1Fd9NhHAiThJ8CKumg==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
@@ -3136,6 +3148,13 @@ packages:
     resolution: {integrity: sha512-LEaXK2WdXVK5ykcw0buWyPMsmLLL2vpHLD6yrNSW+JGEL3BZPA4tpKN6iaMc4AxTTAoaX/sU1rOL51lcIz48ZQ==}
     engines: {node: '>=20.9.0'}
     cpu: [arm]
+    os: [linux]
+    libc: [glibc]
+
+  '@img/sharp-linux-loong64@0.35.5':
+    resolution: {integrity: sha512-FUkjL3h4zzGFXS56AkANnquYsLBK34Jcu7V+OaNji34bTrkM46q+wncf6z+pQo2OLs6Hlng0EcVTdHQNiQqB5Q==}
+    engines: {node: '>=20.9.0'}
+    cpu: [loong64]
     os: [linux]
     libc: [glibc]
 
@@ -3191,19 +3210,19 @@ packages:
     cpu: [wasm32]
 
   '@img/sharp-win32-arm64@0.35.5':
-    resolution: {integrity: sha512-X4t7g+7ZA5DKblCBEXGjUqqemj4vczING/5viFwAL8h4N3qYeyjwdCvRLHi4EdOUI+2Z7UFlp1VM+p/AuEtm6Q==}
+    resolution: {integrity: sha512-xojOKInwLY1Zy79HhsnfA6i1EeFiCr85wWXZg8M+5IATgvie5r3Ee0QP592kfpGZbDIAr33/zqsLwEhxTulbIg==}
     engines: {node: '>=20.9.0'}
     cpu: [arm64]
     os: [win32]
 
   '@img/sharp-win32-ia32@0.35.5':
-    resolution: {integrity: sha512-5Zm82LoBc43nhwNybZlG7Y1KO//Zhsn306fQl29ZOuStHLGTo3BWL83q3cznX0poxSAMuYL1On/BHBxkBeKr6A==}
+    resolution: {integrity: sha512-tybggjIsIwiR1C1BLqsXQ9OGP7JuU/YEj+YfwLt7fLvpDVHeJl9+tSWov/8M9AsFZRF03XMaoebbge6pwTnzjQ==}
     engines: {node: ^20.9.0}
     cpu: [ia32]
     os: [win32]
 
   '@img/sharp-win32-x64@0.35.5':
-    resolution: {integrity: sha512-x76eH0vEiHlcMQu8Y8IenntaACtddpT6W0wmXtWrnKcnKI7ME5DdgqhAD6SEWOEl1v2zDvkZDhFA9KnURwpfqg==}
+    resolution: {integrity: sha512-Wx7xZo/vHt+/ry1XC/3p0hTBprhgPmVRIJ4xXnFk/wfojnAKBvi3spNolovvnj4Dry7SXXh2rVW3OXT77Bi4mg==}
     engines: {node: '>=20.9.0'}
     cpu: [x64]
     os: [win32]
@@ -3243,7 +3262,7 @@ packages:
       svelte: ^5.29.0
 
   '@immich/walkrs@0.0.17':
-    resolution: {integrity: sha512-IIardZ5qFCgiQS0R3eaK7vN1Qj23hM1crUNtS1Yo84PgH53vM2IMI6VNPdXyQoFBv2JC2ZCCwThA4P2RmZ4kFQ==}
+    resolution: {integrity: sha512-4Gv6KTt85Q+/pchZtjI2FSEqfEi+AUFMn+qUMfkZUbl+PWL1GKK90zi+KuWHfaA1MhPOGrHSDGTzmuG0/Svr+Q==, tarball: https://registry.loong64.com/@immich%2fwalkrs/-/walkrs-0.0.17.tgz}
     engines: {pnpm: '>=10.0.0'}
 
   '@inquirer/ansi@2.1.0':
@@ -4983,6 +5002,13 @@ packages:
     os: [linux]
     libc: [musl]
 
+  '@rolldown/binding-linux-loong64-gnu@1.3.4':
+    resolution: {integrity: sha512-K9AQV/rQOq02LW4ppMI4QikkpTrZMLIoZKv7TYYdHO6Jsvs4FUpRG/K66r1NHKIhjJanQaiOhfHf2zOxcqrAvg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [loong64]
+    os: [linux]
+    libc: [glibc]
+
   '@rolldown/binding-linux-ppc64-gnu@1.3.4':
     resolution: {integrity: sha512-o9Wcn8nWrsQasaBRYM4d//FwhlBsTJYWkPVlhlt6FwzpwEoovY4IopRZjk5Fq3+ntRuSDORJjF/nA8sFeF2q6w==}
     engines: {node: ^20.19.0 || >=22.12.0}
@@ -5355,65 +5381,79 @@ packages:
     resolution: {integrity: sha512-yT53FzV4ke0cr/BguDxhWMpm5MJu1O2muzk+tKw6lKHjODAsYArBbWwFbJiaksfzFv1tpkO9QHGzmfs1hJT66g==}
 
   '@tailwindcss/oxide-android-arm64@4.3.5':
-    resolution: {integrity: sha512-Se0z5xMqcSQanJD1IYmO0cGpK3iv0fp3ZsIT7xRJZ1Da5PghvNoc46zz4jIQn+aan3dV9T8AermFNN9QPmsh0Q==}
+    resolution: {integrity: sha512-LzLt8WE0bCPe5m5Q7aU16VzgT2kyk7+ae+c6S3T6PAVytkygkSZAmcfeVRre+HWI1KcYoWKqRNzhVEOEnpxeUA==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [android]
 
   '@tailwindcss/oxide-darwin-arm64@4.3.5':
-    resolution: {integrity: sha512-UPrgTDuUbvmqGMZuCnmI3FKee/tYKzKdp00/kuB4oSGB213VYg8QTdF7lVhnPoBXq/mIfJ+ILoBFqNOboWcMwQ==}
+    resolution: {integrity: sha512-nWRapq9uZ8cMG3OXs1phsD1umFbe8p9VRE0xEbRibt4YWo3h/KQrtqnroDn10Ijn68nctOdCnqNABk2U1kMqdA==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [darwin]
 
   '@tailwindcss/oxide-darwin-x64@4.3.5':
-    resolution: {integrity: sha512-E+p7HEtjI0b8D7kbbWxH067cGui6d4c79COGko9fAPVE3rwc1E7ld2HFCbaG86AOGWS5VKQYqZOaf38ya4uxTQ==}
+    resolution: {integrity: sha512-MUIveWT8FSbY1MdI1xtwNuggxksye1aGnzsoZJy9gl2smzV8QP7WG5arvWA/qPfOpJ1b2CYf2xZKsbTlxDiUzg==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [darwin]
 
   '@tailwindcss/oxide-freebsd-x64@4.3.5':
-    resolution: {integrity: sha512-yWEWcWyAG7rWOcTpJTjdhQ3pcaFY2h+0bqTRfgU3G2fz87ZU3AKdvdZKhslD+kyHnjBUWKvNdRYwIYC5dI1tIg==}
+    resolution: {integrity: sha512-UBBew3Sachp5fzFlRiE5TJdNJtkne71EHSlN9pm7aziNbN+Ovg92q9k2uxssJ3HHBTZrHiUOu9fEQJOpdPgzUQ==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [freebsd]
 
   '@tailwindcss/oxide-linux-arm-gnueabihf@4.3.5':
-    resolution: {integrity: sha512-WmeVjtJhZlr+smpqcdR2kQkkn6arHIJnUIBxTO2EJcTLGY1ecVXNo2hbSn8xc0IH2aEtys936iMWKGyj0GaKnA==}
+    resolution: {integrity: sha512-2QfRvcy9XJaGlMguUku0nGwR64rtkAw6iuCEvbTxyAA1WdFjiQuyTUGhqJ5yiCobXHYs4TMuVva0c89231NBRw==}
     engines: {node: '>= 20'}
     cpu: [arm]
     os: [linux]
 
   '@tailwindcss/oxide-linux-arm64-gnu@4.3.5':
-    resolution: {integrity: sha512-DTCSyucc6ShMp1QMqV5R94Z7xlgNgUzkGmFF1rL5HH2Qjy4eSmEqy+YLGkqqYvWa4sILtgrBt1JjRKbneQtiFQ==}
+    resolution: {integrity: sha512-KQEp4aXGjdnoM24WZfFJ4amJPZTFjtrRE8rEXbe78pjQFsI/T0EWN7kWujR3VgsDn4SaUOaPr7SaJsbDQ/gKjw==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
   '@tailwindcss/oxide-linux-arm64-musl@4.3.5':
-    resolution: {integrity: sha512-H9lsvO4x9E4nE4Hi8h7NHHw0O/kcVSu+iOyFHNGdYzazGgDjFHZbE6S3hQ8kMcbNXSBlMdNi67LV5EVqtpaJtw==}
+    resolution: {integrity: sha512-aZSzSFwH8iBpZl+X5/G3au3Fa+rINOwDUCNRaTzbUqwfNMcB8SwRMNOo5cNQSD3OybYPtQnorqKk8PiBAnRmkQ==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
+  '@tailwindcss/oxide-linux-loong64-gnu@4.3.5':
+    resolution: {integrity: sha512-FrUZJ7mnB/3Bcj8TjSRLQ5kGdJv25v+GW7E/4kadIS6vLqLPZ6AIZ/fs7sBH2LpvxvqaUcRtLRGdVTeHlLfdIQ==}
+    engines: {node: '>= 20'}
+    cpu: [loong64]
+    os: [linux]
+    libc: [glibc]
+
+  '@tailwindcss/oxide-linux-loong64-musl@4.3.5':
+    resolution: {integrity: sha512-OP/+fetqRyOZ0oG92iBrVmmA3QPaJgQ46HY6QzQGyHylSeDsqxs4Ui1Gtbx4fXrgYqb+NOdGxE/zx0RK1jttFg==}
+    engines: {node: '>= 20'}
+    cpu: [loong64]
+    os: [linux]
+    libc: [musl]
+
   '@tailwindcss/oxide-linux-x64-gnu@4.3.5':
-    resolution: {integrity: sha512-4uxQvtBvPuIdl13WfUBj9xMZHH14PtHZ8OZdtLmdyDtG66sCa1t599NZT+jagkUzRtWhuul1qRZQ1nAJscXN5g==}
+    resolution: {integrity: sha512-2DVNe/3NneO14BCbIvWAu4Y+O/q6xBlj2vSv+b4gcYTQzedrjaQXKrsZ0ClcX+XZJlIG/o0gNi+CaNXWyneVMg==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
   '@tailwindcss/oxide-linux-x64-musl@4.3.5':
-    resolution: {integrity: sha512-0JQAzs7jwbA7O6+z/adU+Jk3AXwsu3npAhtr5escXS7TqEqWcaDV7qHuI+0Vy/KQRuVGnLQREcSJWYauyV3oqg==}
+    resolution: {integrity: sha512-QVfdR6+vW++WiDrvUAxV8Njkax2MiH9e4/BB5kTADueb56d47HaI5kOhswtucCA0YlhJGcSynBe6TPp5cGnXyA==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
   '@tailwindcss/oxide-wasm32-wasi@4.3.5':
-    resolution: {integrity: sha512-OJhFmlEfdzMr+avACdi40RPtnkW0B6hXyxL/8r+tnEHBWZji36CYRjEXrrvgBmaYsD3oEOBqwYFRKsYvzFe7Bw==}
+    resolution: {integrity: sha512-D1VhJ4Z2GyhYJBpJjPrIS5bCuqSlGgQfbZB2ghY2pgiqW82lWTMt60JhEiperiUNOpgHR0glfnacVMauzqneIg==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     bundledDependencies:
       - '@napi-rs/wasm-runtime'
@@ -5424,19 +5464,19 @@ packages:
       - tslib
 
   '@tailwindcss/oxide-win32-arm64-msvc@4.3.5':
-    resolution: {integrity: sha512-9o8jgthi+QE5eandnboiJT64VQfnIArfZzSTdgbhEK5aafdiu2jTW9Honi/mwYHxBZuH1vAC57IFyrh+0iK5Gg==}
+    resolution: {integrity: sha512-NOUkcj9sSA9g5dxOzvwjM80BuljJ3B2ER5D2O2J0IoxZZSCwkidH2P+c8Bn77bikXdgNXy01EINsZPb0PZz9Yw==}
     engines: {node: '>= 20'}
     cpu: [arm64]
     os: [win32]
 
   '@tailwindcss/oxide-win32-x64-msvc@4.3.5':
-    resolution: {integrity: sha512-XiKFfIy1RWe7qK4WqByxNW7Oz1/nkOy8o/BWhHminyV1PmpUd8Eedj5v2A8h2kpqeVlz6xRnwk9Fr/ZXNLcZfg==}
+    resolution: {integrity: sha512-dTlSLaqkvFCzw4drFZOoEHFebaN4K045oX1u+jq/18ooSF6wej2k7lX/J6r7O0/OW9o+86pqcOtMf3h2QHH4Fw==}
     engines: {node: '>= 20'}
     cpu: [x64]
     os: [win32]
 
   '@tailwindcss/oxide@4.3.5':
-    resolution: {integrity: sha512-PynqGLZsZvwM9tqD/CUxkOIfyd6K5elZ2MooauzJryP/UqXYgi3yYbtt3N0Xe+MHV/eFKPFQCEfIKAqlAS1CBg==}
+    resolution: {integrity: sha512-7qAp7LAn6G0BfJtwTkN3Lr3KzUhFrCWHZtSW4rf87jcU3nheaIjsUD3TIbhb0aktCr4jOWDYVsziE5TapEPDVw==}
     engines: {node: '>= 20'}
 
   '@tailwindcss/vite@4.3.5':
@@ -9567,6 +9607,14 @@ packages:
     cpu: [arm64]
     os: [linux]
     libc: [musl]
+
+  lightningcss-linux-loong64-gnu@https://registry.loong64.com/lightningcss-linux-loong64-gnu/-/lightningcss-linux-loong64-gnu-1.33.0.tgz:
+    resolution: {integrity: sha512-sb59t8u/d6KBiIaRM6nglI6Qy9U7VcJ7YErtEUBFFC48sPytk20ieD2ANJrionsvg1Tc8bfrf5ju9WMVDKFz4Q==, tarball: https://registry.loong64.com/lightningcss-linux-loong64-gnu/-/lightningcss-linux-loong64-gnu-1.33.0.tgz}
+    version: 1.33.0
+    engines: {node: '>= 12.0.0'}
+    cpu: [loong64]
+    os: [linux]
+    libc: [glibc]
 
   lightningcss-linux-x64-gnu@1.33.0:
     resolution: {integrity: sha512-ar+Ju7LmcN0Jo4FpL4hpFybwNG9/3A/Br5KW2n2jyODg3MEZXaDYADdemoNS+BDNfMgKvylJLj4S5tyRActuAg==}
@@ -16421,6 +16469,9 @@ snapshots:
   '@img/sharp-libvips-linux-arm@1.3.4':
     optional: true
 
+  '@img/sharp-libvips-linux-loong64@1.3.4':
+    optional: true
+
   '@img/sharp-libvips-linux-ppc64@1.3.4':
     optional: true
 
@@ -16447,6 +16498,11 @@ snapshots:
   '@img/sharp-linux-arm@0.35.5':
     optionalDependencies:
       '@img/sharp-libvips-linux-arm': 1.3.4
+    optional: true
+
+  '@img/sharp-linux-loong64@0.35.5':
+    optionalDependencies:
+      '@img/sharp-libvips-linux-loong64': 1.3.4
     optional: true
 
   '@img/sharp-linux-ppc64@0.35.5':
@@ -18366,6 +18422,9 @@ snapshots:
   '@rolldown/binding-linux-arm64-musl@1.3.4':
     optional: true
 
+  '@rolldown/binding-linux-loong64-gnu@1.3.4':
+    optional: true
+
   '@rolldown/binding-linux-ppc64-gnu@1.3.4':
     optional: true
 
@@ -18484,7 +18543,7 @@ snapshots:
     dependencies:
       '@sveltejs/vite-plugin-svelte': 7.3.3(svelte@5.60.0(@typescript-eslint/types@8.74.0))(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(sass@1.102.0)(yaml@2.9.1))
       magic-string: 1.4.5
-      sharp: 0.35.5(@types/node@26.6.11)
+      sharp: 0.35.5(patch_hash=28a268231fac0582154fa0d212337a3af49d61aa3bb1d28ee6d774371522c9f3)(@types/node@26.6.11)
       svelte: 5.60.0(@typescript-eslint/types@8.74.0)
       vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(sass@1.102.0)(yaml@2.9.1)
       vite-imagetools: 12.0.1(@types/node@26.6.11)(vite@8.4.1(@types/node@26.6.11)(jiti@2.7.0)(sass@1.102.0)(yaml@2.9.1))
@@ -18738,6 +18797,12 @@ snapshots:
   '@tailwindcss/oxide-linux-arm64-musl@4.3.5':
     optional: true
 
+  '@tailwindcss/oxide-linux-loong64-gnu@4.3.5':
+    optional: true
+
+  '@tailwindcss/oxide-linux-loong64-musl@4.3.5':
+    optional: true
+
   '@tailwindcss/oxide-linux-x64-gnu@4.3.5':
     optional: true
 
@@ -18762,6 +18827,8 @@ snapshots:
       '@tailwindcss/oxide-linux-arm-gnueabihf': 4.3.5
       '@tailwindcss/oxide-linux-arm64-gnu': 4.3.5
       '@tailwindcss/oxide-linux-arm64-musl': 4.3.5
+      '@tailwindcss/oxide-linux-loong64-gnu': 4.3.5
+      '@tailwindcss/oxide-linux-loong64-musl': 4.3.5
       '@tailwindcss/oxide-linux-x64-gnu': 4.3.5
       '@tailwindcss/oxide-linux-x64-musl': 4.3.5
       '@tailwindcss/oxide-wasm32-wasi': 4.3.5
@@ -23699,6 +23766,8 @@ snapshots:
   lightningcss-linux-arm64-musl@1.33.0:
     optional: true
 
+  lightningcss-linux-loong64-gnu@https://registry.loong64.com/lightningcss-linux-loong64-gnu/-/lightningcss-linux-loong64-gnu-1.33.0.tgz: {}
+
   lightningcss-linux-x64-gnu@1.33.0:
     optional: true
 
@@ -26306,6 +26375,7 @@ snapshots:
       '@rolldown/binding-linux-arm-gnueabihf': 1.3.4
       '@rolldown/binding-linux-arm64-gnu': 1.3.4
       '@rolldown/binding-linux-arm64-musl': 1.3.4
+      '@rolldown/binding-linux-loong64-gnu': 1.3.4
       '@rolldown/binding-linux-ppc64-gnu': 1.3.4
       '@rolldown/binding-linux-s390x-gnu': 1.3.4
       '@rolldown/binding-linux-x64-gnu': 1.3.4
@@ -26572,7 +26642,7 @@ snapshots:
       stream-source: 0.3.5
       text-encoding: 0.6.4
 
-  sharp@0.35.5(@types/node@26.6.11):
+  sharp@0.35.5(patch_hash=28a268231fac0582154fa0d212337a3af49d61aa3bb1d28ee6d774371522c9f3)(@types/node@26.6.11):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -26587,6 +26657,7 @@ snapshots:
       '@img/sharp-libvips-darwin-x64': 1.3.4
       '@img/sharp-libvips-linux-arm': 1.3.4
       '@img/sharp-libvips-linux-arm64': 1.3.4
+      '@img/sharp-libvips-linux-loong64': 1.3.4
       '@img/sharp-libvips-linux-ppc64': 1.3.4
       '@img/sharp-libvips-linux-riscv64': 1.3.4
       '@img/sharp-libvips-linux-s390x': 1.3.4
@@ -26595,6 +26666,7 @@ snapshots:
       '@img/sharp-libvips-linuxmusl-x64': 1.3.4
       '@img/sharp-linux-arm': 0.35.5
       '@img/sharp-linux-arm64': 0.35.5
+      '@img/sharp-linux-loong64': 0.35.5
       '@img/sharp-linux-ppc64': 0.35.5
       '@img/sharp-linux-riscv64': 0.35.5
       '@img/sharp-linux-s390x': 0.35.5
@@ -27899,7 +27971,7 @@ snapshots:
     dependencies:
       '@rollup/pluginutils': 5.4.0
       imagetools-core: 12.0.0
-      sharp: 0.35.5(@types/node@26.6.11)
+      sharp: 0.35.5(patch_hash=28a268231fac0582154fa0d212337a3af49d61aa3bb1d28ee6d774371522c9f3)(@types/node@26.6.11)
       vite: 8.4.1(@types/node@26.6.11)(jiti@2.7.0)(sass@1.102.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@types/node'
